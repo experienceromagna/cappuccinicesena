@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essere Coppia sostenuti dall'Essere Fraternità — Cappuccini Cesena</title>
+<meta name="description" content="Percorso francescano per fidanzati e giovani coppie di sposi al Convento dei Cappuccini di Cesena: un martedì al mese, 20.45–22.45. Si può iniziare in qualsiasi momento.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Essere Coppia sostenuti dall'Essere Fraternità">
+<meta property="og:description" content="Due ore al mese, per voi due. Percorso francescano per fidanzati e giovani coppie di sposi a Cesena.">
+<meta property="og:image" content="img/convento1.jpg">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sabbia:#E8DCC4; --crema:#F3EDE0; --saio:#8A5A34; --saio-scuro:#6F4526;
+  --testo:#3A2413; --testo-2:#6B4A2E; --accento:#993C1D; --chiaro:#FBF6EC;
+  --linea:rgba(58,36,19,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--testo);
+  font-family:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(243,237,224,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.marchio{font-weight:500;font-size:15px;color:var(--testo);text-decoration:none;line-height:1.2}
+.marchio small{display:block;font-weight:300;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accento)}
+.menu{display:none;gap:24px}
+.menu a{color:var(--testo-2);text-decoration:none;font-size:14px}
+.menu a:hover{color:var(--accento)}
+.burger{background:none;border:0;padding:8px;cursor:pointer;display:flex;flex-direction:column;gap:5px}
+.burger span{display:block;width:22px;height:2px;background:var(--testo);border-radius:2px}
+.pannello{display:none;border-top:1px solid var(--linea);padding:14px 0 22px}
+.pannello.aperto{display:block}
+.pannello a{display:block;padding:11px 0;color:var(--testo);text-decoration:none;
+  border-bottom:1px solid var(--linea);font-size:15px}
+@media(min-width:980px){.menu{display:flex}.burger{display:none}.pannello{display:none!important}}
+
+/* HERO */
+.hero{position:relative;min-height:74vh;display:flex;align-items:flex-end;
+  background:var(--saio-scuro);overflow:hidden}
+.hero .sfondo{position:absolute;inset:0}
+.hero .sfondo img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .velo{position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(58,36,19,.15) 0%,rgba(58,36,19,.82) 100%)}
+.hero .wrap{position:relative;padding-top:70px;padding-bottom:56px;color:var(--chiaro)}
+.hero h1{font-size:clamp(32px,7vw,58px);line-height:1.1;font-weight:500;margin:0 0 16px;max-width:15ch}
+.hero p{font-size:17px;color:rgba(251,246,236,.88);max-width:46ch;margin:0 0 28px}
+.occhiello{font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accento);margin:0 0 18px;font-weight:500}
+.hero .occhiello{color:#E8B98C}
+.bottoni{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;text-decoration:none;
+  font-size:15px;font-weight:500}
+.btn-p{background:var(--saio);color:var(--chiaro)}
+.hero .btn-p{background:var(--chiaro);color:var(--saio-scuro)}
+.btn-s{background:transparent;color:var(--saio-scuro);border:1.5px solid var(--saio)}
+.hero .btn-s{color:var(--chiaro);border-color:rgba(251,246,236,.6)}
+
+/* SEZIONI */
+section{padding:62px 0;border-bottom:1px solid var(--linea)}
+section.alt{background:var(--sabbia)}
+h2{font-size:clamp(25px,5vw,36px);font-weight:500;line-height:1.2;margin:0 0 10px}
+.sottotitolo{color:var(--testo-2);margin:0 0 32px;max-width:56ch}
+h3{font-size:17px;font-weight:500;margin:0 0 8px}
+p{margin:0 0 14px}
+.etichetta{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accento);font-weight:500;margin-bottom:14px}
+
+.griglia{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.griglia{grid-template-columns:1fr 1fr}}
+.scheda{background:var(--crema);border-radius:16px;padding:26px;border:1px solid var(--linea)}
+.riga{display:flex;justify-content:space-between;gap:14px;padding:10px 0;
+  border-bottom:1px solid var(--linea);font-size:15px}
+.riga:last-child{border-bottom:0}
+.riga span:last-child{font-weight:500;white-space:nowrap}
+.nota{font-size:14px;color:var(--testo-2);margin-top:18px;padding-left:16px;
+  border-left:2px solid var(--accento)}
+
+/* FOTO con segnaposto automatico */
+.ph{position:relative;background:var(--sabbia);border-radius:16px;overflow:hidden;
+  aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+section.alt .ph{background:var(--crema)}
+.ph img{width:100%;height:100%;object-fit:cover;position:relative;z-index:2}
+.ph.alta{aspect-ratio:3/4}
+.ph.larga{aspect-ratio:21/9}
+
+.due{display:grid;gap:26px;grid-template-columns:1fr;align-items:center}
+@media(min-width:760px){.due{grid-template-columns:1fr 1fr;gap:40px}}
+.due.inverti > :first-child{order:2}
+@media(max-width:759px){.due.inverti > :first-child{order:0}}
+
+/* GALLERIA */
+.galleria{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.galleria{grid-template-columns:repeat(3,1fr)}}
+.galleria .ph{aspect-ratio:1/1;border-radius:14px}
+
+/* calendario */
+.cal{margin:0;padding:0;list-style:none}
+.cal li{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--linea);font-size:15px}
+.cal li:last-child{border-bottom:0}
+.cal .data{min-width:104px;color:var(--accento);font-weight:500;font-size:14px}
+details{margin-top:18px}
+summary{cursor:pointer;color:var(--accento);font-size:15px;font-weight:500;padding:8px 0}
+.cit{font-size:clamp(19px,3.6vw,26px);line-height:1.4;font-weight:300;max-width:26ch;margin:0 0 22px}
+.cit b{font-weight:500;color:var(--accento)}
+
+.contatti{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.contatti{grid-template-columns:1fr 1fr}}
+.contatto{background:var(--crema);border:1px solid var(--linea);border-radius:14px;
+  padding:18px 20px;text-decoration:none;color:var(--testo);display:block}
+.contatto b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accento);font-weight:500;margin-bottom:4px}
+.contatto span{font-size:15px;font-weight:400}
+
+footer{background:var(--saio);color:var(--chiaro);padding:44px 0 36px;font-size:14px}
+footer a{color:var(--chiaro)}
+footer .social{display:flex;gap:14px;margin:18px 0;flex-wrap:wrap}
+footer .social a{border:1px solid rgba(251,246,236,.4);border-radius:999px;
+  padding:8px 18px;text-decoration:none;font-size:14px}
+.min{opacity:.72;font-size:12.5px;margin-top:18px}
+.daconf{background:rgba(153,60,29,.1);border-radius:8px;padding:3px 9px;font-size:12px;
+  color:var(--accento);font-weight:500;white-space:nowrap}
+.cantiere{background:rgba(153,60,29,.07);border:1px solid rgba(153,60,29,.2);
+  border-radius:14px;padding:18px 20px;margin-top:16px}
+.cantiere .frase{font-size:15px;color:var(--saio-scuro);font-style:italic;margin:0 0 10px}
+.cantiere .come{font-size:14px;color:var(--testo-2);margin:0}
+.cantiere .come a{color:var(--accento);text-decoration:none;font-weight:500}
+
+.hero{min-height:62vh}
+.cta-finale{background:var(--saio);color:var(--chiaro);border-radius:20px;padding:34px 28px;margin-top:36px}
+.cta-finale h3{font-size:24px;margin-bottom:10px}
+.cta-finale p{color:rgba(251,246,236,.88);max-width:52ch}
+.cta-finale .btn-p{background:var(--chiaro);color:var(--saio-scuro)}
+.cta-finale .btn-s{color:var(--chiaro);border-color:rgba(251,246,236,.6)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <a class="marchio" href="index.html">Frati Minori Cappuccini<small>Cesena · Colle Garampa</small></a>
+      <nav class="menu">
+        <a href="index.html#orari">Orari</a>
+        <a href="index.html#convento">Convento</a>
+        <a href="index.html#coppie">Coppie</a>
+        <a href="index.html#giovani">Giovani</a>
+        <a href="index.html#contatti">Contatti</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="sfondo"><img src="img/convento1.jpg" alt="Il convento dei Cappuccini sul Colle Garampa"></div>
+  <div class="velo"></div>
+  <div class="wrap">
+    <p class="occhiello">Percorso per fidanzati e giovani coppie di sposi</p>
+    <h1>Chi vi ha insegnato a stare in coppia?</h1>
+    <p>Se la risposta è «boh», forse vi meritate una risposta migliore. Due ore al mese, per voi due, insieme ad altre coppie.</p>
+    <div class="bottoni">
+      <a class="btn btn-p" href="https://forms.gle/u2aGfKnCXPyj8r2C7" target="_blank" rel="noopener">Iscriviti al percorso</a>
+      <a class="btn btn-s" href="https://wa.me/393357776590?text=Ciao%20fr.%20Adriano%2C%20vorrei%20informazioni%20sul%20percorso%20Essere%20Coppia" target="_blank" rel="noopener">Scrivi a fr. Adriano</a>
+    </div>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="etichetta">Percorso ECEF · anno 2026/2027 · 4º anno</div>
+    <h2>Essere Coppia sostenuti dall'Essere Fraternità</h2>
+    <p class="sottotitolo">Un percorso formativo francescano per fidanzati e giovani coppie di sposi. Non sostituisce i cammini delle parrocchie e delle diocesi: offre un sostegno in più, alla luce della spiritualità francescana.</p>
+
+    <div class="due" style="margin-bottom:30px">
+      <div class="scheda">
+        <div class="riga"><span>Quando</span><span>un martedì al mese</span></div>
+        <div class="riga"><span>Orario</span><span>20.45 – 22.45</span></div>
+        <div class="riga"><span>Dove</span><span>Convento dei Cappuccini, Cesena</span></div>
+        <div class="riga"><span>Indirizzo</span><span>Salita Cappuccini 341</span></div>
+      </div>
+      <div>
+        <p><b style="font-weight:500">Come si svolge un incontro.</b> Un breve momento di preghiera, l'introduzione al tema e le indicazioni per il lavoro a casa. Poi lo spazio di condivisione nella coppia, la condivisione e l'ascolto in gruppo con le coppie animatrici, e la preghiera finale.</p>
+        <p style="color:var(--accento);font-size:15px;font-weight:500">Si può iniziare in qualsiasi momento: l'itinerario ha un andamento ciclico.</p>
+      </div>
+    </div>
+
+    <h3>I temi dell'anno</h3>
+    <ul class="cal">
+      <li><span class="data">12 gen 2027</span><span>Una proposta francescana per le coppie</span></li>
+      <li><span class="data">9 feb 2027</span><span>L'impegno sociale e politico</span></li>
+      <li><span class="data">9 mar 2027</span><span>La capacità di litigare e di perdonarsi</span></li>
+      <li><span class="data">6 apr 2027</span><span>Il matrimonio sacramento</span></li>
+      <li><span class="data">4 mag 2027</span><span>La capacità di progettare assieme</span></li>
+      <li><span class="data">5–6 giu 2027</span><span>Fine settimana di vita fraterna: «Maschile/femminile, singolare/plurale»</span></li>
+    </ul>
+
+    <details>
+      <summary>Gli obiettivi del percorso</summary>
+      <ul style="color:var(--testo-2);font-size:15px;padding-left:20px">
+        <li>Consolidare le basi per la vita di coppia</li>
+        <li>Stimolare una comunicazione efficace</li>
+        <li>Facilitare la crescita umana, spirituale e relazionale</li>
+        <li>Sostenere il cammino di discernimento vocazionale e missionario</li>
+        <li>Conoscere la spiritualità francescana laicale e fare esperienza di fraternità</li>
+      </ul>
+    </details>
+
+    <div class="cta-finale">
+      <h3>Due ore al mese. Per voi due.</h3>
+      <p>Potete iscrivervi con il modulo, oppure parlare prima con fr. Adriano per capire se il percorso fa per voi.</p>
+      <div class="bottoni">
+        <a class="btn btn-p" href="https://forms.gle/u2aGfKnCXPyj8r2C7" target="_blank" rel="noopener">Iscriviti al percorso</a>
+        <a class="btn btn-s" href="https://wa.me/393357776590?text=Ciao%20fr.%20Adriano%2C%20vorrei%20informazioni%20sul%20percorso%20Essere%20Coppia" target="_blank" rel="noopener">WhatsApp a fr. Adriano</a>
+        <a class="btn btn-s" href="tel:+393357776590">Chiamalo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div style="font-weight:500;font-size:16px">Frati Minori Cappuccini — Cesena</div>
+    <div style="opacity:.8">Salita Cappuccini 341, 47521 Cesena (FC) · dal 1559 sul Colle Garampa</div>
+    <div class="min">© 2026 Frati Minori Cappuccini di Cesena · <a href="privacy.html">Privacy</a> · <a href="index.html">Home</a></div>
+  </div>
+</footer>
+</body>
+</html>
