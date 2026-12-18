@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagina non trovata — Cappuccini Cesena</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
+/* Poppins ospitato sul sito: nessuna chiamata a server esterni */
+@font-face{font-family:"Poppins";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/poppins-300.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/poppins-400.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/poppins-500.woff2") format("woff2")}
+
 :root{--sabbia:#E8DCC4;--saio:#8A5A34;--chiaro:#FBF6EC;--testo:#3A2413;--testo-2:#6B4A2E;--accento:#993C1D}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:var(--sabbia);color:var(--testo);
@@ -28,6 +30,7 @@ p{color:var(--testo-2);font-size:16px;margin:0 0 28px}
   <h1>Questa porta non si apre.</h1>
   <p>La pagina che cercavi non esiste, o ha cambiato posto. Le altre sono tutte aperte.</p>
   <a class="btn" href="/">Torna all'ingresso</a>
+  <p style="margin-top:28px;font-size:13px;opacity:.7"><a href="/privacy.html" style="color:var(--testo-2)">Privacy e cookie</a></p>
 </div>
 </body>
 </html>
