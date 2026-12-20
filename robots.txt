@@ -1,5 +1,39 @@
+# Frati Minori Cappuccini di Cesena — https://fraticappuccinicesena.it/
+# Contenuti pubblici: indicizzazione e citazione da parte di motori di ricerca
+# e assistenti AI sono benvenute. La pagina privacy ha meta noindex.
+
 User-agent: *
 Allow: /
-Disallow: /privacy.html
+
+# Crawler e assistenti AI esplicitamente ammessi
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
 
 Sitemap: https://fraticappuccinicesena.it/sitemap.xml
