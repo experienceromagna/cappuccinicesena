@@ -121,7 +121,8 @@
   --linea:rgba(58,36,19,.14);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
 body{margin:0;background:var(--crema);color:var(--testo);
   font-family:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -179,11 +180,12 @@ p{margin:0 0 14px}
 
 .griglia{display:grid;gap:16px;grid-template-columns:1fr}
 @media(min-width:700px){.griglia{grid-template-columns:1fr 1fr}}
-.scheda{background:var(--crema);border-radius:16px;padding:26px;border:1px solid var(--linea)}
+.scheda{background:var(--crema);border-radius:16px;padding:26px;border:1px solid var(--linea);max-width:100%}
 .riga{display:flex;justify-content:space-between;gap:14px;padding:10px 0;
   border-bottom:1px solid var(--linea);font-size:15px}
 .riga:last-child{border-bottom:0}
-.riga span:last-child{font-weight:500;white-space:nowrap}
+.riga span{min-width:0}
+.riga span:last-child{font-weight:500;text-align:right;overflow-wrap:break-word}
 .nota{font-size:14px;color:var(--testo-2);margin-top:18px;padding-left:16px;
   border-left:2px solid var(--accento)}
 
@@ -199,6 +201,7 @@ section.alt .ph{background:var(--crema)}
 @media(max-width:759px){.ph.bettola{aspect-ratio:4/3}}
 
 .due{display:grid;gap:26px;grid-template-columns:1fr;align-items:center}
+.due > *,.griglia > *{min-width:0}
 @media(min-width:760px){.due{grid-template-columns:1fr 1fr;gap:40px}}
 .due.inverti > :first-child{order:2}
 @media(max-width:759px){.due.inverti > :first-child{order:0}}
