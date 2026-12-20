@@ -194,6 +194,9 @@ section.alt .ph{background:var(--crema)}
 .ph img{width:100%;height:100%;object-fit:cover;position:relative;z-index:2}
 .ph.alta{aspect-ratio:3/4}
 .ph.larga{aspect-ratio:21/9}
+/* foto Bettola: quadrata di gruppo, su mobile niente ritaglio verticale */
+.ph.bettola img{object-position:50% 68%}
+@media(max-width:759px){.ph.bettola{aspect-ratio:4/3}}
 
 .due{display:grid;gap:26px;grid-template-columns:1fr;align-items:center}
 @media(min-width:760px){.due{grid-template-columns:1fr 1fr;gap:40px}}
@@ -448,8 +451,8 @@ footer .social a{border:1px solid rgba(251,246,236,.4);border-radius:999px;
         <p style="margin-top:14px;font-size:15px;color:var(--testo-2)">Programma della serata: apericena tutti insieme, spazio di condivisione, giochi vari e pillole francescane.</p>
         <p style="margin-top:14px;font-size:15px;color:var(--testo-2)">Info e prenotazioni: Emanuele <a href="tel:+393496517867" style="color:inherit">349 651 7867</a> · Arianna <a href="tel:+393661760390" style="color:inherit">366 176 0390</a></p>
       </div>
-      <div class="ph alta">
-        <img src="img/giovani.jpg" alt="Giovani in cerchio nel giardino del convento" loading="lazy" decoding="async" onerror="this.closest('.ph').style.display='none'">
+      <div class="ph alta bettola">
+        <img src="img/giovani.jpg" alt="Giovani in cerchio nel giardino del convento" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.closest('.ph').style.display='none'">
       </div>
     </div>
 
